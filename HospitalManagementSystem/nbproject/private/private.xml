@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/db/DBConnection.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/model/Doctor.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/model/Patient.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/model/Appointment.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/dao/DoctorDAO.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/dao/PatientDAO.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/dao/AppointmentDAO.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/swing/LoginFrame.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/swing/Dashboard.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/swing/PatientFrame.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/swing/DoctorFrame.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/swing/AppointmentFrame.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/src/TestConnection.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/nbproject/project.properties</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/nbproject/genfiles.properties</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/HospitalManagementSystem/build.xml</file>
+        </group>
+    </open-files>
+</project-private>
